@@ -6,7 +6,7 @@ permalink: /publication/paper2
 excerpt: 'Multi-view learning, Data fusion, Earth observation, Crop classification.'
 date: 2025-09-01
 venue: 'International Journal of Applied Earth Observation and Geoinformation'
-paperurl: 'https://fmenat.github.io/files/paper2.pdf'
+paperurl: 'https://arxiv.org/pdf/2403.16582'
 doiurl: '10.1016/j.jag.2025.104823'
 codeurl: 'github.com/fmenat/optimal-multiview-crop-classifier'
 citation: 'Mena, Francisco, Diego Arenas, and Andreas Dengel. "In the search for optimal multi-view learning models for crop classification with global remote sensing data." International Journal of Applied Earth Observation and Geoinformation 143 (2025): 104823.'

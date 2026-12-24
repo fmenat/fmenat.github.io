@@ -6,6 +6,7 @@ permalink: /publication/conf9
 excerpt: 'Crop yield prediction, Dataset, Remote sensing.'
 date: 2026-04-01
 venue: 'IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)'
+doiurl: '10.1109/CVPR54509.2026.02139'
 citation: 'Miranda, Miro, et al. "YieldSAT: A multimodal benchmark dataset for high-resolution crop yield prediction." arXiv preprint arXiv:2604.00940 (2026).'
 dataurl: 'yieldsat.github.io'
 header:

@@ -6,7 +6,7 @@ permalink: /publication/paper6
 excerpt: 'Earth observation, Multi-view learning, Data fusion.'
 date: 2024-02-02
 venue: 'IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing'
-paperurl: 'https://fmenat.github.io/files/paper5.pdf'
+paperurl: 'https://fmenat.github.io/files/paper6.pdf'
 doiurl: '10.1109/JSTARS.2024.3361556'
 citation: 'Mena, Francisco, et al. "Common practices and taxonomy in deep multiview fusion for remote sensing applications." IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 17 (2024): 4797-4818.'
 header: 
