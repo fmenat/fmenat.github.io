@@ -49,7 +49,7 @@
   </p>
 {% endif %}
 
-{% if post.excerpt %}
+{% if post.excerpt and include.hide_excerpt != true %}
   <p class="archive__item-excerpt" itemprop="description">
     {% if post.collection == 'publications' %}
     Keywords: 
